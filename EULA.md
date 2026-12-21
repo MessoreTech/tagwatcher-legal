@@ -7,7 +7,7 @@ This End User License Agreement ("EULA") is concluded between You and the Develo
 
 “Confirmation” means an email from JetBrains confirming Your rights to use a Paid Plugin and containing important information about Your license or Subscription.
 
-"Developer" means MessoreTech, the vendor of the Plugin on JetBrains Marketplace, based in Araraquara, São Paulo, Brazil.
+"Developer" means EZEQUIEL MESSORE, a sole proprietorship registered in Brazil under CNPJ 34.310.820/0001-00, doing business as MessoreTech, the vendor of the Plugin on JetBrains Marketplace, based in Araraquara, São Paulo, Brazil.
 
 “Documentation” means the latest versions of all online technical documentation available for a Plugin at JetBrains Marketplace and any other relevant Plugin documentation provided either by JetBrains or the Developer that applies to the Plugin.
 
